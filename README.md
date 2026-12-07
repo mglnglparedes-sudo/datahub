@@ -1,16 +1,68 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# DataHub
 
-Currently, two official plugins are available:
+Plataforma web desarrollada con React para consultar usuarios y administrar publicaciones mediante la API pública JSONPlaceholder.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Funcionalidades
 
-## React Compiler
+- Visualización de usuarios registrados.
+- Consulta de nombre, correo electrónico y empresa.
+- Visualización de publicaciones generales.
+- Consulta de publicaciones filtradas por usuario.
+- Creación de publicaciones.
+- Edición de publicaciones.
+- Eliminación de publicaciones.
+- Validación de campos obligatorios.
+- Mensajes de confirmación y error.
+- Diseño adaptable a diferentes dispositivos.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologías utilizadas
 
-## Expanding the ESLint configuration
+- React
+- JavaScript
+- CSS3
+- Vite
+- React Router DOM
+- Fetch API
+- JSONPlaceholder
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Instalación y ejecución
+
+1. Clonar el repositorio:
+
+   ```bash
+   git clone https://github.com/mglnglparedes-sudo/datahub.git
+   ```
+
+2. Entrar en la carpeta:
+
+   ```bash
+   cd datahub
+   ```
+
+3. Instalar dependencias:
+
+   ```bash
+   npm install
+   ```
+
+4. Ejecutar el proyecto:
+
+   ```bash
+   npm run dev
+   ```
+
+## API utilizada
+
+https://jsonplaceholder.typicode.com/
+
+**Nota:** JSONPlaceholder es una API de prueba. Las operaciones de creación, edición y eliminación simulan respuestas del servidor. Las publicaciones nuevas se gestionan localmente durante la sesión.
+
+## Enlaces del proyecto
+
+- **Aplicación desplegada:** https://datahub-beige.vercel.app
+- **Repositorio GitHub:** https://github.com/mglnglparedes-sudo/datahub
+
+---
+
+Desarrollado como proyecto académico utilizando React y JSONPlaceholder.
